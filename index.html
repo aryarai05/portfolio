@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | AI/ML Engineer | B.Tech CSE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">Portfolio</div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-social">
+                    <a href="https://www.linkedin.com/in/arya-rai07/" target="_blank" class="nav-social-link"
+                        title="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.474-2.237-1.67-2.237-.91 0-1.452.614-1.69 1.207-.087.216-.11.517-.11.819v5.78h-3.554s.047-9.375 0-10.366h3.554v1.464c.45-.694 1.256-1.684 3.057-1.684 2.233 0 3.904 1.46 3.904 4.6v5.986zM5.337 9.433c-1.144 0-1.915-.758-1.915-1.708 0-.955.768-1.71 1.96-1.71s1.914.755 1.96 1.71c0 .95-.769 1.708-1.915 1.708zm1.946 10.019H3.39V8.585h3.893v10.867zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z" />
+                        </svg>
+                    </a>
+                    <a href="https://github.com/aryarai05" target="_blank" class="nav-social-link" title="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-img-container">
+                    <img src="pp.jpeg" alt="Profile Picture" class="profile-img">
+                </div>
+                <h1 class="hero-title">Hi, I'm Arya Rai</h1>
+                <div class="hero-subtitle-role">I am a <span id="typing-text"></span><span class="cursor">|</span></div>
+                <p class="hero-subtitle">Currently Pursuing B.Tech CSE | AI/ML Specialization</p>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a B.Tech CSE student with a passion for Artificial Intelligence and Machine Learning.I focus
+                        on developing intelligent solutions that leverage data science and deep learning technologies.
+                    </p>
+                    <p>With expertise in Python, TensorFlow, Machine Learning algorithms, and Data Analysis, I build
+                        innovative AI/ML applications that solve real-world problems. I'm enthusiastic about exploring
+                        neural networks, NLP, computer vision, and predictive analytics to create impactful
+                        technological solutions.</p>
+                    <a href="https://drive.google.com/file/d/1F00e5MusJjX9Lp8HW-kwdBSQECZLnhWF/view?usp=sharing"
+                        class="CV-link" target="_blank">View CV→</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image-full">
+                        <svg viewBox="0 0 400 350" xmlns="http://www.w3.org/2000/svg"
+                            style="width: 100%; height: auto;">
+                            <!-- Background -->
+                            <rect width="400" height="350" fill="#e8eef7" />
+
+                            <!-- Title -->
+                            <text x="200" y="30" font-size="24" font-weight="bold" text-anchor="middle"
+                                fill="#6c5ce7">Calibration Curve</text>
+
+                            <!-- Y-axis -->
+                            <line x1="50" y1="40" x2="50" y2="300" stroke="#6c5ce7" stroke-width="2" />
+
+                            <!-- X-axis -->
+                            <line x1="50" y1="300" x2="380" y2="300" stroke="#6c5ce7" stroke-width="2" />
+
+                            <!-- Grid lines -->
+                            <line x1="50" y1="240" x2="380" y2="240" stroke="#ddd" stroke-width="1"
+                                stroke-dasharray="5,5" />
+                            <line x1="50" y1="180" x2="380" y2="180" stroke="#ddd" stroke-width="1"
+                                stroke-dasharray="5,5" />
+                            <line x1="50" y1="120" x2="380" y2="120" stroke="#ddd" stroke-width="1"
+                                stroke-dasharray="5,5" />
+                            <line x1="130" y1="40" x2="130" y2="300" stroke="#ddd" stroke-width="1"
+                                stroke-dasharray="5,5" />
+                            <line x1="210" y1="40" x2="210" y2="300" stroke="#ddd" stroke-width="1"
+                                stroke-dasharray="5,5" />
+                            <line x1="290" y1="40" x2="290" y2="300" stroke="#ddd" stroke-width="1"
+                                stroke-dasharray="5,5" />
+
+                            <!-- Y-axis labels -->
+                            <text x="35" y="305" font-size="12" text-anchor="end" fill="#6c5ce7">0</text>
+                            <text x="35" y="245" font-size="12" text-anchor="end" fill="#6c5ce7">4</text>
+                            <text x="35" y="185" font-size="12" text-anchor="end" fill="#6c5ce7">8</text>
+                            <text x="35" y="125" font-size="12" text-anchor="end" fill="#6c5ce7">12</text>
+
+                            <!-- X-axis labels -->
+                            <text x="50" y="320" font-size="12" text-anchor="middle" fill="#6c5ce7">0</text>
+                            <text x="130" y="320" font-size="12" text-anchor="middle" fill="#6c5ce7">10</text>
+                            <text x="210" y="320" font-size="12" text-anchor="middle" fill="#6c5ce7">20</text>
+                            <text x="290" y="320" font-size="12" text-anchor="middle" fill="#6c5ce7">30</text>
+
+                            <!-- Axis labels -->
+                            <text x="15" y="170" font-size="12" fill="#6c5ce7" text-anchor="middle"
+                                transform="rotate(-90 15 170)">Absorbance</text>
+                            <text x="215" y="340" font-size="12" fill="#6c5ce7" text-anchor="middle">Concentration
+                                (μg/ml)</text>
+
+                            <!-- Calibration line -->
+                            <line x1="50" y1="285" x2="380" y2="85" stroke="#6c5ce7" stroke-width="3" />
+
+                            <!-- Data points -->
+                            <circle cx="50" cy="285" r="5" fill="#e74c3c" />
+                            <circle cx="100" cy="243" r="5" fill="#e74c3c" />
+                            <circle cx="150" cy="201" r="5" fill="#e74c3c" />
+                            <circle cx="200" cy="159" r="5" fill="#e74c3c" />
+                            <circle cx="250" cy="117" r="5" fill="#e74c3c" />
+                            <circle cx="300" cy="75" r="5" fill="#e74c3c" />
+
+                            <!-- Legend/Equation -->
+                            <text x="220" y="50" font-size="13" fill="#e74c3c">● Absorbance</text>
+                            <text x="220" y="70" font-size="12" fill="#6c5ce7">y = 0.3943x + 0.1048</text>
+                            <text x="220" y="85" font-size="12" fill="#6c5ce7">R² = 0.9988</text>
+                        </svg>
+                    </div>
+                    <h3 class="project-title">Calibration Curve for Joint Testing</h3>
+                    <p class="project-description">An advanced web application designed to generate and visualize
+                        calibration curves for joint testing purposes. This tool allows engineers and technicians to
+                        input test data, automatically calculate calibration parameters, and generate precise graphical
+                        representations. Features include data validation, curve fitting algorithms, and exportable
+                        reports for quality assurance documentation.</p>
+                    <a href="https://github.com/aryarai05/Callibration-curve-for-joint-testing_"
+                        class="project-link">View Project →</a>
+                </div>
+
+                <div class="">
+                    <div class="project-image-photo">
+                        <img src="https://bigthink.com/wp-content/uploads/2022/04/hiding-in-plain-sight.webp?w=1704"
+                            alt="Invisible Cloak" class="project-photo">
+                    </div>
+                    <h3 class="project-title">Invisible Cloak</h3>
+                    <p class="project-description">A creative and interactive web-based cloak application that displays
+                        time in an unconventional way. Built with HTML5 Canvas and JavaScript, it features smooth
+                        animations, customizable themes, and multiple cloak display modes. The application demonstrates
+                        advanced DOM manipulation, real-time updates, and provides an engaging user experience with
+                        modern design principles.</p>
+                    <a href="https://github.com/aryarai05/Invisible-now" class="project-link">View Project →</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <p>C++, Python, Java, JavaScript</p>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Frameworks</h3>
+                    <p>HTML, CSS, ReactJS, NodeJS, Express</p>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <p>Git, GitHub, AWS, VS Code, LeetCode, Figma</p>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <p>Problem Solving, Time Management, Adaptability</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <h3 class="education-degree">Bachelor of Technology</h3>
+                    <p class="education-field">Computer Science Engineering (AI/ML Minor)</p>
+                    <p class="education-institute">Lovely Professional University</p>
+                    <p class="education-year">Graduated: 2023</p>
+                </div>
+
+                <div class="education-card">
+                    <h3 class="education-degree">Intermediate</h3>
+                    <p class="education-institute">Central Public School</p>
+                    <p class="education-year">Completed: 2022</p>
+                    <p class="education-percentage">Percentage: 82%</p>
+                </div>
+
+                <div class="education-card">
+                    <h3 class="education-degree">Matriculation</h3>
+                    <p class="education-institute">Central Public School</p>
+                    <p class="education-year">Completed: 2020</p>
+                    <p class="education-percentage">Percentage: 84%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid">
+                <div class="certification-card">
+                    <div class="cert-icon">📜</div>
+                    <h3 class="cert-title">Data Structures and Algorithms using C++</h3>
+                    <p class="cert-description">Comprehensive certification covering fundamental and advanced data
+                        structures, algorithm design patterns, and optimization techniques using C++ programming
+                        language.</p>
+                    <a href="https://drive.google.com/file/d/171p7yDh9nAEtxYBLy57gtRPc7CJ0Ilem/view?usp=sharing"> View
+                        certificate→</a>
+                </div>
+
+                <div class="certification-card">
+                    <div class="cert-icon">🤖</div>
+                    <h3 class="cert-title">ChatGPT-4 Prompt Engineering</h3>
+                    <p class="cert-description">Advanced training in prompt engineering techniques for ChatGPT-4,
+                        covering generative AI principles, LLM optimization, and practical applications of large
+                        language models.</p>
+                    <a href="https://drive.google.com/file/d/1Z3XYVvhuLQIFM0VyWhw_xfRIIYWiFwEV/view?usp=sharing"> View
+                        certificate→</a>
+                </div>
+
+                <div class="certification-card">
+                    <div class="cert-icon">⚙️</div>
+                    <h3 class="cert-title">Computational Theory: Language Principles & Finite Automata</h3>
+                    <p class="cert-description">In-depth certification covering formal language theory, finite automata,
+                        computational complexity, and theoretical foundations of computer science.</p>
+                    <a href="https://drive.google.com/file/d/1upFD2v63BaWUQAEPeQYdq2On5-2-yYqE/view?usp=sharing"> View
+                        certificate→</a>
+                </div>
+
+                <div class="certification-card">
+                    <div class="cert-icon">✨</div>
+                    <h3 class="cert-title">Master Generative AI & Generative AI Tools</h3>
+                    <p class="cert-description">Specialized certification in generative AI technologies including
+                        ChatGPT and advanced generative AI tools, focusing on practical implementation and real-world
+                        applications.</p>
+                    <a href="https://drive.google.com/file/d/1YCvqVgGB-92GHlJNDIm-JwEyja3dwUgQ/view?usp=sharing"> View
+                        certificate→</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section id="contact-info" class="contact-info">
+        <div class="container">
+            <h2 class="section-title">Contact Information</h2>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <h3>Name</h3>
+                    <p>Arya Rai</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <a href="mailto:aryarai272@gmail.com">aryarai272@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <a href="tel:+916307772152">+91 6307772152</a>
+                </div>
+                <div class="contact-item">
+                    <h3>Location</h3>
+                    <p>Varanasi, Uttar Pradesh, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get In Touch Section (Contact Form) -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-message"
+                style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto; color: #cccccc; font-size: 1.1rem; line-height: 1.6;">
+                I'm currently looking for new opportunities, my inbox is always open. Whether you have a question or
+                just want to say hi, I'll try my best to get back to you!
+            </p>
+            <form id="contactForm" class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
